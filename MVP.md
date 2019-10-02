@@ -16,21 +16,20 @@
 - user can view / add posts on a 'wall' at a specific location.  focus indoors
 - default size is sticky note size
 - be able to type notes
-- users have to scan around for notes
+- users have to scan around to see the virtual notes
 
 ## STRETCH
-- notifications
-- maps
-- private / public
+- notifications when users are nearby an existing note
+- integrate map to show location of existing notes around town
+- mark notes as private / public
 - user management
 - sharing / tag friends / select viewers
-- broadcast location and note.  if following not possible, then tag location and broadcast message there
+- broadcast location and note.  if following a user not possible, then tag location and broadcast message there
 - shared notes
 
 # tech stack
 - mobile app
 - - react native / native-cli
-- - deployment for friends & family
-- viro (for AR)
-- geo location api (google places, react native geo locations service)
-- 
+- - viro (for AR)
+- - geo location api (google places, react native geo locations service)
+- need to figure out deployment for friends & family : maybe testflight?
