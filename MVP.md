@@ -1,3 +1,4 @@
+# what problem are we solving
 - save trees
 - spread positivity
 - save data
@@ -7,3 +8,17 @@
 - exposure for independent artists
 - interactive / network
 
+# goals
+## TIER 1
+- user can view / add posts on a 'wall' at a specific location.  focus indoors
+- default size is sticky note size
+- be able to type notes
+- users have to scan around for notes
+
+## STRETCH
+- notifications
+- maps
+- private / public
+- user management
+- sharing / tag friends / select viewers
+- broadcast location and note.  if following not possible, then tag location and broadcast message there
