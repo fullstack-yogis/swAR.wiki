@@ -1,3 +1,6 @@
+# Overview
+- AR post-it notes that users can see and interact with 
+
 # what problem are we solving
 - save trees
 - spread positivity
