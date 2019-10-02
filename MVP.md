@@ -22,3 +22,12 @@
 - user management
 - sharing / tag friends / select viewers
 - broadcast location and note.  if following not possible, then tag location and broadcast message there
+- shared notes
+
+# tech stack
+- mobile app
+- - react native / expo / native-cli / ionic
+- - deployment for friends & family
+- viro (for AR)
+- geo location api (google places)
+- 
