@@ -29,8 +29,8 @@
 
 # tech stack
 - mobile app
-- - react native / expo / native-cli / ionic
+- - react native / native-cli
 - - deployment for friends & family
 - viro (for AR)
-- geo location api (google places)
+- geo location api (google places, react native geo locations service)
 - 
